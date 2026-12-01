@@ -6,6 +6,6 @@ They may not be used, copied, modified, distributed, sublicensed, sold, or acces
 
 All proprietary information remains the sole property of Shane Flowers.
 
-The source code in every repository on this account is private and is not for public use. Shane Flowers is the sole copyright holder of all original code in those repositories. Anyone given access must sign a non-disclosure agreement with Shane Flowers before viewing or using the code.
+The source code in every repository on this account is private and is not for public use. Shane Flowers is the sole copyright holder of all original code in those repositories. Anyone given access must sign a non-disclosure agreement with Shane Flowers before viewing or using the code. Any use of anything belonging to Shane Flowers without his permission will be enforced to the fullest extent of the law, and he will seek the maximum damages available under the law. His information and software code is screened regularly for copyright.
 
 Third-party components in those repositories stay under their own licenses.
